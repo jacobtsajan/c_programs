@@ -1,0 +1,29 @@
+# Ignore compiled executables
+*.exe
+
+# Ignore object files
+*.o
+
+# Ignore compiled libraries
+*.dll
+*.so
+*.dylib
+
+# Ignore temporary or backup files
+*.out
+*.log
+*.tmp
+*~
+
+# Ignore files created by IDEs/editors
+.vscode/
+*.swp
+*.swo
+*.bak
+*.old
+*.orig
+
+# Ignore macOS / Windows system files
+.DS_Store
+Thumbs.db
+desktop.ini
